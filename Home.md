@@ -15,3 +15,6 @@ If we want to estimate some unknown quantity $\mu$, we can find $N$ values of so
 The larger the value of $N$, the better the estimate.
 
 # References
+1. Options, futures and other derivatives by John C Hull
+2. Fifty challenging problems in probability with solutions by Frederick Mosteller
+3. A primer for the Monte Carlo Method by Ilya M. Sobol'

@@ -22,7 +22,7 @@ We uniformly draw numbers at random from the interval $(0,1)$ until the sum exce
 
 One way to see this is the fact that the probability of the sum of the first $n$ numbers chosen being less than $1$ is $\frac{1}{n!}$. Then the expected number of number we need is the sum of all these probabilities as we vary $n$, which gives us $e$.
 
-We run $N$ simulations where we constantly pick numbers at random from $(0,1)$ interval until the sum exceeds $1$. The average number of numbers needed gives us an estimate of $e$.
+We run $N$ simulations where we pick numbers at random from $(0,1)$ interval until the sum exceeds $1$. The average number of numbers needed gives us an estimate of $e$.
 
 # Method to estimate Euler's constant $\gamma$
 An interesting constant that shows up in different areas of mathematics is Euler's constant $\gamma$ (not to be confused with Euler's number $e$). One instance where it shows up in probability theory, is in estimating Harmonic series of the form 

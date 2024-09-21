@@ -6,7 +6,7 @@ The area of the largest circle that can be drawn in a unit square is $\pi(\frac{
 Picking $N$ points and calculating the average number of points in the circle is an estimate of $\frac{\pi}{4}$. We multiply our estimate by $4$ to get an estimate of $\pi$.
 
 # Method 2 to estimate $\pi$ (using Buffon's needle problem)
-Let's say we have a graph sheet with horizontal and vertical lines that are spaced 1 unit apart. If we randomly drop a needle with length $\frac{1}{2}$ on the graph sheet, then the probability that it crosses a horizontal line on the graph sheet is $\frac{1}{\pi}$. 
+Let's say we have a graph sheet with horizontal and vertical lines that are spaced 1 unit apart. If we drop a needle with length $\frac{1}{2}$ on the graph sheet at random, then the probability that it crosses a horizontal line on the graph sheet is $\frac{1}{\pi}$. 
 
 The indicator function to check if the needle crosses a horizontal line is our random variable with expected value $\frac{1}{\pi}$.
 
@@ -18,7 +18,7 @@ This was a question first posed in the 18th century and it is called Buffon's ne
 
 # Method to estimate Euler's number $e$
 
-We uniformly randomly draw numbers from the interval $(0,1)$ until the sum exceeds $1$. Then the number of such numbers needed has an expected value of $e$ (which is Euler's number).
+We uniformly draw numbers at random from the interval $(0,1)$ until the sum exceeds $1$. Then the number of such numbers needed has an expected value of $e$ (which is Euler's number).
 
 One way to see this is the fact that the probability of the sum of the first $n$ numbers chosen being less than $1$ is $\frac{1}{n!}$. Then the expected number of number we need is the sum of all these probabilities as we vary $n$, which gives us $e$.
 
@@ -46,3 +46,12 @@ $$Q(p) = \mu - \beta\ln(-\ln(p))$$.
 If $U$ is drawn uniformly at random from $(0,1)$, then $Q(U)$ has a Gumbel distribution with parameters $\mu$ and $\beta$.
 
 If we set $\mu$ and $\beta$ to be $0$ and calculate the average values of $Q(U)$ that we get, then we expect to get $\gamma$.
+
+# Method to Geometrically estimate $\sqrt2$
+If we uniformly pick a point at random on the x-axis between $0$ and $2$, then the probability that its distance from the origin is less than $\sqrt2$ (which amounts to checking if its square is less than $2$) is 
+
+<p align="center"> $$\frac{\sqrt2}{2} = \frac{1}{\sqrt2}$$ </p>
+
+In this manner, we don't explicitly use $\sqrt2$ in the condition we check (i.e $x^2 \leq 2 $). 
+
+We pick $N$ points uniformly at random and take its average to get an estimate of $\sqrt2$. Its reciprocal is the desired estimate of $\sqrt2$.

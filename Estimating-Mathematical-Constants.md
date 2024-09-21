@@ -25,3 +25,24 @@ One way to see this is the fact that the probability of the sum of the first $n$
 We run $N$ simulations where we constantly pick numbers at random from $(0,1)$ interval until the sum exceeds $1$. The average number of numbers needed gives us an estimate of $e$.
 
 # Method to estimate Euler's constant $\gamma$
+An interesting constant that shows up in different areas of mathematics is Euler's constant $\gamma$ (not to be confused with Euler's number $e$). One instance where it shows up in probability theory, is in estimating Harmonic series of the form 
+
+<p align="center">$$1 + \frac{1}{2} + \frac{1}{3} + ... + \frac{1}{n}$$ </p>
+
+An estimate of such a Harmonic series for large values of $n$ is 
+
+<p align="center"> $$\ln(n) + \gamma + \frac{1}{2n}$$ </p> 
+
+Another instance where $\gamma$ shows up is in a probability distribution called Gumbel distribution which we will use to estimate $\gamma$.
+
+The Gumbel distribution with parameters $\mu$ and $\beta$ is a distribution with cumulative distribution function given by
+<p align="center"> $$F(x) = exp(-exp(-\frac{(x-\mu)}{\beta}))$$ </p>
+
+The Gumbel distribution has mean $\mu + \gamma\beta$ and variance $\frac{\pi^2}{6}\beta^2$ where $\gamma$ is Euler's constant.
+
+The quantile function (inverse cumulative distribution function) $Q(p)$ of a Gumbel distribution is given by
+$$Q(p) = \mu - \beta\ln(-\ln(p))$$.
+
+If $U$ is drawn uniformly at random from $(0,1)$, then $Q(U)$ has a Gumbel distribution with parameters $\mu$ and $\beta$.
+
+If we set $\mu$ and $\beta$ to be $0$ and calculate the average values of $Q(U)$ that we get, then we expect to get $\gamma$.

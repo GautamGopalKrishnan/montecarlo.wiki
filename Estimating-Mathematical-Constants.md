@@ -55,3 +55,41 @@ If we uniformly pick a point at random on the x-axis between $0$ and $2$, then t
 In this manner, we don't explicitly use $\sqrt2$ in the condition we check (i.e $x^2 \leq 2 $). 
 
 We pick $N$ points uniformly at random and take its average to get an estimate of $\sqrt2$. Its reciprocal is the desired estimate of $\sqrt2$.
+
+# Method to estimate the golden ratio ($\phi$)
+The golden ratio is a mathematical constant that appears in various contexts and has been studied since antiquity. It is the positive root of the quadratic equation $x^2 - x - 1 = 0$ and is equal to $\frac{1+\sqrt5}{2}$.
+
+For $a$, $b$ with $a>b>0$, we say $a$ is in golden ratio to $b$ if
+<p align="center"> $$\frac{a+b}{a} = \frac{a}{b} = \phi$$ </p>
+
+We choose $N$ values of $a$ and $b$ uniformly at random from $(0,1)$ interval. The fraction such that the difference between $\frac{a+b}{a}$, $\frac{a}{b}$ is minimal is our estimate for $\phi$. 
+
+The error in our estimate is less than $\frac{1}{N}$.
+
+# Method to estimate the silver ratio ($\delta_s$)
+The silver ratio is another mathematical constant like the golden ratio. It satisfies the quadratic equation $x^2 - 2x -1 = 0$. Its value is $1+\sqrt2$.
+
+For $a$, $b$ with $a>b>0$, we say $a$ is in silver ratio to $b$ if
+<p align="center"> $$\frac{2a+b}{a} = \frac{a}{b} = \delta_s$$ </p>
+
+We choose $N$ values of $a$ and $b$ uniformly at random from $(0,1)$ interval. The fraction such that the difference between $\frac{2a+b}{a}$, $\frac{a}{b}$ is minimal is our estimate for $\phi$. 
+
+The error in our estimate is less than $\frac{1}{N}$.
+
+We can use our estimate for $\delta_s$ to get an estimate for $\sqrt2$.
+
+# An alternate method to estimate $\delta_s$ and $\sqrt2$
+If we pick a point uniformly at random from a unit square, then the probability that its projection to the principal diagonal is within one unit to one of the vertices is $\frac{2}{\delta_s}$.
+
+The indicator function that checks if the projection of the random point we picked is within unit distance from the vertex is our random variable with mean $\frac{2}{\delta_s}$. We pick $N$ points uniformly at random from the square and the number of points satisfying the condition is our estimate for $\frac{2}{\delta_S}$.
+
+We use this to get an estimate for $\delta_s$ and $\sqrt2$.
+
+
+
+
+
+
+
+
+

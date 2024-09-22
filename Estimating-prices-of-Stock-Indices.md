@@ -31,7 +31,7 @@ $$ u_i = \ln\left(\frac{S_i}{S_{i-1}}\right) $$
 
 is normally distributed, by $It\hat{o}'s$ lemma. The mean of this distribution is the *drift* of the security, while the standard deviation is the *volatility*.
 
-Log returns are also convenient because they sum in a nice manner. Since
+Log returns are very convenient because they sum in a nice manner. Since
 
 $$\begin{align*}
 \sum_{i=1}^n u_i &= \ln\left(\frac{S_n}{S_{n-1}}\right) + \dots + \ln\left(\frac{S_1}{S_0}\right) \\

@@ -17,6 +17,8 @@ Putting these facts together, the stochastic model for stock prices has the alge
 or
 <p align="center"> $$ \frac{dS}{S} = \mu dt + \sigma dz$$ </p>
 
+This model of stock-price behaviour is called Geometric Brownian motion.
+
 The discrete version of this model has the equation
 <p align="center"> $$ \Delta S = \mu S\Delta t + \sigma S\epsilon\Delta t$$ </p>
 

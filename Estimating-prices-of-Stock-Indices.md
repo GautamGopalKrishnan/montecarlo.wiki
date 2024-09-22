@@ -62,5 +62,6 @@ We use historical data to estimate $\mu$ and $\sigma$ of stock indices and then 
 - This makes it a maximum likelihood estimate instead of an unbiased estimate but it simplifies calculations.
 - The expected change in a variable is very small when compared with the standard deviation of changes.
 - So, we assume that the mean of the daily log return over the previous $n$ days is 0.
+- We check that $\mu$ has roughly remained constant over time and we use the mean from historical data for $\mu$.
 
 With these simplifications, we get $\mu$, $\sigma$ and run $N$ Monte Carlo simulations for a large value of $N$ to predict the prices of selected stock indices in the near future.

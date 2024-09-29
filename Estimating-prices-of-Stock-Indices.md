@@ -57,7 +57,7 @@ We use historical data to estimate $\mu$ and $\sigma$ of stock indices and then 
 
 - We do not need the volatility for the entire historical data.
 - We only need the volatility of the stock prices on the current day.
-- Volatility estimation can be done in a number of ways (eg: EWMA, ARCH, GARCH) which are interesting on their own.
+- Volatility estimation can be done in a number of ways (eg: EWMA, ARCH, GARCH) which are interesting on their own. In particular, we have implemented GARCH(1,1) on a related project [here](https://github.com/GautamGopalKrishnan/garch) on github.
 - We instead do a rolling volatility calculation on the previous $n$ days.
 - This makes it a maximum likelihood estimate instead of an unbiased estimate but it simplifies calculations.
 - The expected change in a variable is very small when compared with the standard deviation of changes.

@@ -49,8 +49,8 @@ $$ S_n = S_0 \exp{\sum_{i=1}^n u_i}. $$
 The drift of the security is equal to $\mu-\frac{1}{2}\sigma^2$.
 
 Thus, we have the mean (or expected values) as
-<p align="center"> $$\mathbf{E}\left(\frac{\Delta S}{S}\right) = \mu$$ </p>
-<p align="center"> $$\mathbf{E}(\Delta(\ln S)) = \mu-\frac{1}{2}\sigma^2$$ </p>
+<p align="center"> $$\mathbb{E}\left(\frac{\Delta S}{S}\right) = \mu$$ </p>
+<p align="center"> $$\mathbb{E}(\Delta(\ln S)) = \mu-\frac{1}{2}\sigma^2$$ </p>
 
 # Assumptions to simplify calculations
 We use historical data to estimate $\mu$ and $\sigma$ of stock indices and then run Monte Carlo simulations. We make use of the following observations.
